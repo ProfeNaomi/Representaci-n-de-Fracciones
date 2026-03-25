@@ -1,0 +1,5 @@
+{
+  "name": "Visualizador de Fracciones",
+  "description": "Aplicación interactiva para visualizar fracciones propias e impropias y calcular fracciones de números enteros.",
+  "requestFramePermissions": []
+}
